@@ -9,3 +9,4 @@ openpyxl
 httpx
 pytest
 PyJWT
+pymysql
