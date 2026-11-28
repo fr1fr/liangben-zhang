@@ -10,7 +10,7 @@ Android 和网页用同一套界面、同一个账号记账。手记按常见记
 
 界面在 `client/`，接口在 `server/`。注册后有默认账本、分类和现金/微信/支付宝三个账户。可以记支出、收入和转账。转账不进本月支出。
 
-本地数据库用 MySQL，装在 `E:\mysql`。连接串在 `server/.env`，不要提交。测试仍用临时 SQLite，不碰这台 MySQL。
+数据库用 MySQL。连接串只写在 `server/.env`，不要提交。测试仍用临时 SQLite，不碰本机 MySQL。
 
 ```text
 cd server
